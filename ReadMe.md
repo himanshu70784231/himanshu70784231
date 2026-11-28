@@ -1,24 +1,13 @@
-<!-- =============== HERO SECTION =============== -->
+ <div align="center">
 
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:123456,100:00D9FF&height=200&section=header&text=Himanshu%20Chauhan&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Aspiring%20Software%20Developer&descAlignY=60&descSize=18" width="100%"/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020024,50:123456,100:00D9FF&height=200&section=header&text=Himanshu%20Chauhan&fontSize=45&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20BCA%20Student&descAlignY=60&descSize=17" width="100%"/>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=BCA+Student+%7C+Developer;Building+AI-Powered+Applications;Exploring+Software+Engineering;Learning+DSA+%26+Backend+Development;Code.+Learn.+Build.+Repeat."/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&duration=3000&pause=900&color=00D9FF&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub!;Building+AI-powered+Applications;Exploring+Software+Engineering;Learning+DSA+%26+Backend+Development;Turning+Ideas+Into+Code" />
-
-<p>
 <a href="https://github.com/himanshu70784231">
-<img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github"/>
+<img src="https://img.shields.io/github/followers/himanshu70784231?style=for-the-badge&logo=github&label=Followers&color=00D9FF"/>
 </a>
-<a href="https://www.linkedin.com/in/himanshu-chauhan-16019a381/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
-</a>
-<a href="https://instagram.com/himanshu92900">
-<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram"/>
-</a>
-</p>
-
-<img src="https://komarev.com/ghpvc/?username=himanshu70784231&style=for-the-badge&color=00D9FF&label=PROFILE+VIEWS"/>
+<img src="https://komarev.com/ghpvc/?username=himanshu70784231&style=for-the-badge&color=blueviolet&label=PROFILE+VIEWS"/>
 
 </div>
 
@@ -27,78 +16,72 @@
 ## 👨‍💻 About Me
 
 ```yaml
-name: Himanshu Chauhan
-education: BCA Student
-role: Aspiring Software Developer
-interests:
-  - Artificial Intelligence
+Name: Himanshu Chauhan
+Education: BCA Student
+Role: Aspiring Software Developer
+Interests:
   - Software Development
+  - Artificial Intelligence
   - Data Structures & Algorithms
-  - Backend Engineering
+  - Backend Development
   - 3D Code Visualization
 
-currently_building: CODE3D-AI
-mindset: Learn | Build | Improve | Repeat
+Current Project: CODE3D-AI
+Goal: Build useful real-world applications
+Philosophy: Learn | Build | Improve
 ```
 
-I enjoy exploring programming concepts, developing practical applications and solving problems through technology.
+- 💻 Interested in programming and software engineering.
+- 🤖 Exploring AI and Machine Learning.
+- 🚀 Building projects to improve practical skills.
+- 📚 Practicing programming and problem-solving.
+- 🌱 Always learning new technologies.
 
----
-
-## ⚡ What I'm Working On
-
-<table>
-<tr>
-<td width="50%">
+## ⚡ Currently Working On
 
 ### 🤖 CODE3D-AI
 
-An AI-powered code learning and visualization platform.
+An AI-powered programming learning platform focused on understanding code through interactive visualization.
 
 - Interactive 3D code visualization
-- AI code explanations
+- AI-powered code explanations
 - Programming logic exploration
-- Learning-focused interface
+- Learning-focused experience
 
-[Explore CODE3D-AI →](https://github.com/himanshu70784231/CODE3D-AI)
+<a href="https://github.com/himanshu70784231/CODE3D-AI">
+<img src="https://img.shields.io/badge/Explore-CODE3D--AI-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
+</a>
 
-</td>
-<td width="50%">
-
-### 📚 My Learning Journey
-
-- Improving Java and C++
-- Practicing DSA
-- Exploring AI/ML
-- Developing backend systems
-- Building better web applications
-
-</td>
-</tr>
-</table>
+<a href="https://code-3-d-ai.vercel.app/">
+<img src="https://img.shields.io/badge/Live-Demo-success?style=for-the-badge&logo=vercel"/>
+</a>
 
 ---
 
-## 🧰 Technology Arsenal
+## 🛠️ Technical Skills
 
-### Languages
+**Programming Languages**
+
 <p>
-<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js" />
+<img src="https://skillicons.dev/icons?i=c,cpp,java,python,js"/>
 </p>
 
-### Frontend & Visualization
+**Frontend Development**
+
 <p>
-<img src="https://skillicons.dev/icons?i=html,css,react,vite,threejs" />
+<img src="https://skillicons.dev/icons?i=html,css,react,vite,threejs"/>
 </p>
 
-### Backend & Database
+**Backend & Database**
+
 <p>
-<img src="https://skillicons.dev/icons?i=nodejs,spring,postgres" />
+<img src="https://skillicons.dev/icons?i=nodejs,spring,postgres"/>
 </p>
 
-### Development Tools
+**Tools & Platforms**
+
 <p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman,vercel" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman,vercel"/>
 </p>
 
 ---
@@ -108,16 +91,16 @@ An AI-powered code learning and visualization platform.
 <div align="center">
 
 <a href="https://github.com/himanshu70784231/CODE3D-AI">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=himanshu70784231&repo=CODE3D-AI&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=himanshu70784231&repo=CODE3D-AI&theme=tokyonight&hide_border=true"/>
 </a>
 
 <a href="https://github.com/himanshu70784231/road-racer-game">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=himanshu70784231&repo=road-racer-game&theme=tokyonight&hide_border=true" />
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=himanshu70784231&repo=road-racer-game&theme=tokyonight&hide_border=true"/>
 </a>
 
 </div>
 
-**More projects:**
+**Other repositories**
 
 - [Road Racer Game 1](https://github.com/himanshu70784231/road-racer-game1)
 - [Car Game](https://github.com/himanshu70784231/car-game)
@@ -126,7 +109,7 @@ An AI-powered code learning and visualization platform.
 
 ---
 
-## 📊 GitHub Analytics Dashboard
+## 📊 GitHub Analytics
 
 <div align="center">
 
@@ -154,13 +137,13 @@ An AI-powered code learning and visualization platform.
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/himanshu70784231/himanshu70784231/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%"/>
+<img src="https://raw.githubusercontent.com/himanshu70784231/himanshu70784231/output/github-contribution-grid-snake-dark.svg" width="100%" alt="GitHub Contribution Snake"/>
 
 </div>
 
 ---
 
-## 🏆 GitHub Achievements
+## 🏆 GitHub Trophies
 
 <div align="center">
 
@@ -170,28 +153,28 @@ An AI-powered code learning and visualization platform.
 
 ---
 
-## 🎯 2026 Developer Roadmap
+## 🎯 My Learning Roadmap
 
-- [x] Build CODE3D-AI project
+- [x] Build CODE3D-AI
 - [x] Explore frontend development
-- [ ] Strengthen Java and C++
-- [ ] Master Data Structures & Algorithms
-- [ ] Improve backend development
+- [ ] Improve Java and C++
+- [ ] Strengthen DSA problem-solving
+- [ ] Improve backend engineering
 - [ ] Explore AI/ML development
-- [ ] Build more real-world applications
+- [ ] Build more real-world projects
 
 ---
 
-## 🤝 Let's Connect
+## 🤝 Connect With Me
 
 <div align="center">
 
 <a href="https://www.linkedin.com/in/himanshu-chauhan-16019a381/">
-<img src="https://img.shields.io/badge/LinkedIn-Professional_Network-0A66C2?style=for-the-badge&logo=linkedin"/>
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin"/>
 </a>
 
 <a href="https://instagram.com/himanshu92900">
-<img src="https://img.shields.io/badge/Instagram-Connect-E4405F?style=for-the-badge&logo=instagram"/>
+<img src="https://img.shields.io/badge/Instagram-Follow-E4405F?style=for-the-badge&logo=instagram"/>
 </a>
 
 <a href="https://github.com/himanshu70784231">
@@ -200,13 +183,11 @@ An AI-powered code learning and visualization platform.
 
 </div>
 
----
-
 <div align="center">
 
-### "Great software is built one commit at a time."
+### 💡 "Great things are built one commit at a time."
 
-**Thanks for visiting my profile!**
+Thanks for visiting my profile! ⭐
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,100:020024&height=110&section=footer" width="100%"/>
 
