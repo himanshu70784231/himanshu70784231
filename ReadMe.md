@@ -52,58 +52,81 @@
 
 </div>
 
-
-<!-- =============== ABOUT / DEVELOPER PROFILE =============== -->
+<!-- =============== DEVELOPER PROFILE / VERSION 02 =============== -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:06B6D4,50:6366F1,100:A855F7&height=3&section=header" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0F172A,50:312E81,100:0891B2&height=4&section=header" width="100%"/>
 
-<h2>01 &nbsp; / &nbsp; ABOUT THE DEVELOPER</h2>
-
-<h1>Turning Ideas Into Working Software.</h1>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2800&pause=700&color=06B6D4&center=true&vCenter=true&width=550&lines=Software+Developer;AI+%26+Technology+Enthusiast;Building+%2A+Learning+%2A+Improving" alt="Developer tagline"/>
+<br/>
 
 <p>
-  I enjoy building practical software solutions, exploring emerging technologies,
-  and turning complex ideas into useful digital experiences.
+  <samp>HELLO, WORLD! &nbsp; / &nbsp; WELCOME TO MY PROFILE</samp>
+</p>
+
+<h1>Code. Create. Evolve.</h1>
+
+<h3>I'm Himanshu Chauhan</h3>
+
+<p>
+  <b>Software Developer</b> &nbsp;·&nbsp;
+  <b>AI Enthusiast</b> &nbsp;·&nbsp;
+  <b>Tech Explorer</b>
+</p>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2600&pause=700&color=38BDF8&center=true&vCenter=true&width=600&lines=Crafting+Ideas+Into+Digital+Solutions;Exploring+Software+%26+Artificial+Intelligence;Learning+Today.+Building+Tomorrow." alt="Typing animation"/>
+
+<br/>
+
+<p align="center">
+  <i>
+    Curious about technology. Passionate about problem-solving.
+    Focused on building software that makes a difference.
+  </i>
 </p>
 
 <br/>
 
 <table align="center">
-  <tr>
-    <td align="center" width="50%">
-      <b>⚡ CURRENTLY BUILDING</b><br/><br/>
-      <a href="https://code-3-d-ai.vercel.app/"><b>CODE3D-AI</b></a><br/>
-      <sub>AI-powered Code Visualization Platform</sub>
-    </td>
-    <td align="center" width="50%">
-      <b>⌘ CURRENTLY EXPLORING</b><br/><br/>
-      <b>Java · Backend · Full-Stack</b><br/>
-      <sub>AI / ML · Cloud Technologies</sub>
-    </td>
-  </tr>
+<tr>
+<td align="center">
+  <sub>01 / PROJECT</sub><br/><br/>
+  <a href="https://code-3-d-ai.vercel.app/">
+    <b>CODE3D-AI ↗</b>
+  </a><br/>
+  <sub>AI-Powered Code Visualization</sub>
+</td>
+<td align="center">
+  <sub>02 / FOCUS</sub><br/><br/>
+  <b>Software Engineering</b><br/>
+  <sub>Java · Backend · Full-Stack</sub>
+</td>
+<td align="center">
+  <sub>03 / INTEREST</sub><br/><br/>
+  <b>AI & Emerging Tech</b><br/>
+  <sub>AI/ML · Cloud · Innovation</sub>
+</td>
+</tr>
 </table>
 
 <br/>
 
-<b>MY APPROACH</b>
-
 <p>
-  <code>THINK</code> &nbsp;→&nbsp;
-  <code>BUILD</code> &nbsp;→&nbsp;
-  <code>TEST</code> &nbsp;→&nbsp;
-  <code>IMPROVE</code>
+  <code>01 THINK</code> &nbsp;
+  <code>02 CREATE</code> &nbsp;
+  <code>03 EXPERIMENT</code> &nbsp;
+  <code>04 EVOLVE</code>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:06B6D4,50:6366F1,100:A855F7&height=3&section=footer" width="100%"/>
+<br/>
+
+<sub>━━━━━━━━━━ &nbsp; ALWAYS BUILDING. ALWAYS LEARNING. &nbsp; ━━━━━━━━━━</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0891B2,50:312E81,100:0F172A&height=4&section=footer" width="100%"/>
 
 </div>
 
-<!-- =============== END ABOUT SECTION =============== -->
-
+<!-- =============== END PROFILE =============== -->
 
 | 🔭 Focus Area | Details |
 |---|---|
