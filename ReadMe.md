@@ -28,16 +28,60 @@ I enjoy building practical software, exploring emerging technologies, and solvin
 
 </div>
 
-| Category | Information |
-|---|---|
-| 🎓 **Education** | Bachelor of Computer Applications (BCA) |
-| 👨‍💻 **Role** | Aspiring Software Developer |
-| 🧠 **Core Interests** | Software Development, AI & Problem Solving |
-| 🛠️ **Current Focus** | CODE3D-AI & Full-Stack Development |
-| 📚 **Learning** | Java, DSA, Backend Engineering |
-| 🎯 **Long-Term Goal** | Build scalable and impactful software |
 
-### ⚡ Quick Navigation
+
+## ⚡ Developer Command Center
+
+<div align="center">
+
+<a href="https://github.com/himanshu70784231?tab=repositories">
+<img src="https://img.shields.io/badge/📂_EXPLORE_PROJECTS-View_Repositories-2563EB?style=for-the-badge"/>
+</a>
+
+<a href="https://code-3-d-ai.vercel.app/">
+<img src="https://img.shields.io/badge/🚀_CODE3D--AI-LIVE_DEMO-7C3AED?style=for-the-badge"/>
+</a>
+
+<a href="https://github.com/himanshu70784231?tab=stars">
+<img src="https://img.shields.io/badge/⭐_MY_FAVORITES-Explore_Stars-F59E0B?style=for-the-badge"/>
+</a>
+
+<a href="https://www.linkedin.com/in/himanshu-chauhan-16019a381/">
+<img src="https://img.shields.io/badge/🤝_LET'S_CONNECT-LinkedIn-0A66C2?style=for-the-badge"/>
+</a>
+
+</div>
+
+<details>
+<summary><b>🧠 Explore My Developer Roadmap</b></summary>
+
+| Area | Current Focus |
+|---|---|
+| Programming | C, C++, Java, Python |
+| Web Development | HTML, CSS, JavaScript, React |
+| Backend | APIs, Node.js, Spring Boot |
+| Database | MySQL, PostgreSQL |
+| AI & Innovation | AI applications, code visualization |
+| Problem Solving | DSA and algorithms |
+
+</details>
+
+<details>
+<summary><b>🚀 Explore My Main Project</b></summary>
+
+**CODE3D-AI**
+
+An AI-assisted code visualization and interactive programming learning platform.
+
+- Code visualization
+- AI-powered explanations
+- Interactive learning
+- Software development
+
+[View Source Code](https://github.com/himanshu70784231/CODE3D-AI) · [Open Live Demo](https://code-3-d-ai.vercel.app/)
+
+</details>
+
 
 <div align="center">
 
