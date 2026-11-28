@@ -58,41 +58,47 @@
 
 <a id="about"></a>
 
-## 👋 About Me
+
+<!-- =============== ABOUT ME =============== -->
+
+<h2 align="center">
+  <img src="https://img.shields.io/badge/ABOUT%20ME-0B132B?style=for-the-badge&logo=github&logoColor=22D3EE"/>
+</h2>
 
 <div align="center">
 
 ### Turning Ideas Into Working Software
 
-*I enjoy engineering practical solutions, exploring emerging technologies and transforming complex ideas into meaningful software.*
+**Software Developer | AI Enthusiast | Problem Solver**
+
+I enjoy building practical solutions, exploring emerging technologies,  
+and transforming ideas into meaningful software.
 
 <br/>
 
-<img src="https://img.shields.io/badge/01-ENGINEERING-00D9FF?style=flat-square&labelColor=0B132B" alt="Engineering"/>
-<img src="https://img.shields.io/badge/02-INNOVATION-A78BFA?style=flat-square&labelColor=0B132B" alt="Innovation"/>
-<img src="https://img.shields.io/badge/03-CONTINUOUS%20LEARNING-34D399?style=flat-square&labelColor=0B132B" alt="Continuous learning"/>
+<img src="https://img.shields.io/badge/ENGINEERING-06B6D4?style=flat-square"/>
+<img src="https://img.shields.io/badge/INNOVATION-8B5CF6?style=flat-square"/>
+<img src="https://img.shields.io/badge/CONTINUOUS%20LEARNING-10B981?style=flat-square"/>
 
 <br/><br/>
 
-<sub>BUILDING WITH PURPOSE · LEARNING WITH CURIOSITY · IMPROVING EVERY DAY</sub>
-
 </div>
 
-<br/>
-
 ```bash
-$ whoami
-  Himanshu Chauhan | Software Developer | AI Enthusiast
-
-$ current_project
-  CODE3D-AI - AI-powered code visualization platform
-
-$ exploring
-  Java | Backend Engineering | Full-Stack | AI/ML | Cloud
-
-$ mindset
-  Think. Build. Test. Improve.
+┌──[ HIMANSHU@DEVELOPER ]
+│
+├── Role       : Software Developer & AI Enthusiast
+├── Building   : CODE3D-AI
+├── Exploring  : Java • Backend • Full-Stack • AI/ML • Cloud
+└── Philosophy : Think → Build → Test → Improve
 ```
+
+<div align="center">
+  <sub>✦ BUILD WITH PURPOSE · INNOVATE WITH CURIOSITY · GROW EVERY DAY ✦</sub>
+</div>
+
+<!-- =============== END ABOUT ME =============== -->
+
 
 | 🔭 Focus Area | Details |
 |---|---|
