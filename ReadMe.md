@@ -18,19 +18,39 @@
 
 ---
 
-## 👋 Hello, World!
+## 🧭 Developer Overview
 
-> *"I turn ideas into practical, scalable software — and make complex code easy to see and understand."*
+<div align="center">
 
-```java
-public class Himanshu {
-    String role       = "Software Developer & AI Enthusiast";
-    String building   = "CODE3D-AI (AI-powered code visualization)";
-    String[] strong   = {"DSA", "Java", "C++", "Python", "Web Dev"};
-    String[] learning = {"Backend Architecture", "AI/ML", "Cloud", "System Design"};
-    String mindset    = "Learn -> Build -> Ship -> Improve";
-}
-```
+### Turning Ideas Into Technology
+
+I enjoy building practical software, exploring emerging technologies, and solving programming challenges through continuous learning.
+
+</div>
+
+| Category | Information |
+|---|---|
+| 🎓 **Education** | Bachelor of Computer Applications (BCA) |
+| 👨‍💻 **Role** | Aspiring Software Developer |
+| 🧠 **Core Interests** | Software Development, AI & Problem Solving |
+| 🛠️ **Current Focus** | CODE3D-AI & Full-Stack Development |
+| 📚 **Learning** | Java, DSA, Backend Engineering |
+| 🎯 **Long-Term Goal** | Build scalable and impactful software |
+
+### ⚡ Quick Navigation
+
+<div align="center">
+
+[![Projects](https://img.shields.io/badge/🚀_Projects-Explore-0A66C2?style=for-the-badge)](#-featured-project)
+[![Tech Stack](https://img.shields.io/badge/🛠️_Tech_Stack-Explore-6C3483?style=for-the-badge)](#-technology-stack)
+[![GitHub Stats](https://img.shields.io/badge/📊_GitHub_Stats-View-138D75?style=for-the-badge)](#-github-analytics)
+[![Contact](https://img.shields.io/badge/🤝_Contact-Me-E67E22?style=for-the-badge)](#-connect-with-me)
+
+</div>
+
+---
+
+
 
 | 🔭 Focus | Details |
 |---|---|
