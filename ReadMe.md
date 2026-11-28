@@ -289,15 +289,6 @@ helping learners understand algorithms, data structures and program flow.
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=himanshu70784231&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="Contribution activity graph"/>
-
-<br/><br/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=himanshu70784231&theme=radical&no-frame=true&margin-w=6&column=7" width="95%" alt="GitHub trophies"/>
-
-</div>
-
----
 
 <!-- ===================== COLLABORATION ===================== -->
 
