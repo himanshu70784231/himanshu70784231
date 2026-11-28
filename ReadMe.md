@@ -1,22 +1,43 @@
-<!-- ===================== HERO ===================== -->
+
+<!-- ===================== HERO SECTION ===================== -->
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f2027,50:203a43,100:2c5364&height=250&section=header&text=Himanshu%20Chauhan&fontSize=55&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=Software%20Developer%20%7C%20AI%20Builder%20%7C%20Problem%20Solver&descSize=18&descAlignY=62" alt="header" />
+<img
+  src="https://capsule-render.vercel.app/api?type=venom&color=0:0B132B,50:1C2541,100:3A506B&height=260&section=header&text=Himanshu%20Chauhan&fontSize=56&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Software%20Developer%20%7C%20AI%20Enthusiast%20%7C%20Problem%20Solver&descSize=17&descAlignY=62"
+  width="100%"
+  alt="Himanshu Chauhan - Developer Profile"
+/>
+
+<a href="https://readme-typing-svg.demolab.com">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Building+CODE3D-AI;Developing+AI-powered+applications;Exploring+Java%2C+Backend+%26+Full-Stack;Turning+ideas+into+working+software"
+    alt="Developer Typing Animation"
+  />
+</a>
+
+<br/>
 
 <a href="https://github.com/himanshu70784231">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=900&color=00D8FF&center=true&vCenter=true&width=750&lines=Building+CODE3D-AI+%F0%9F%9A%80;Making+code+visual%2C+interactive+%26+intelligent;Java+%E2%80%A2+C%2B%2B+%E2%80%A2+Python+%E2%80%A2+Full-Stack;Always+learning%2C+always+shipping+%E2%9A%A1" alt="Typing SVG" />
+  <img src="https://img.shields.io/badge/GitHub-Profile-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://www.linkedin.com/in/himanshu-chauhan-16019a381/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://code-3-d-ai.vercel.app/">
+  <img src="https://img.shields.io/badge/CODE3D--AI-Live%20Project-6C63FF?style=for-the-badge&logo=vercel&logoColor=white" alt="CODE3D-AI"/>
 </a>
 
 <br/><br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=himanshu70784231&label=Profile%20Views&color=0e75b6&style=flat-square)
-![Followers](https://img.shields.io/github/followers/himanshu70784231?style=flat-square&color=2c5364)
-![Repos](https://img.shields.io/badge/Open%20to-Collaboration-brightgreen?style=flat-square)
-![Location](https://img.shields.io/badge/Based%20in-India%20%F0%9F%87%AE%F0%9F%87%B3-orange?style=flat-square)
+<img src="https://komarev.com/ghpvc/?username=himanshu70784231&label=PROFILE%20VIEWS&color=1C2541&style=flat-square" alt="Profile Views"/>
+<img src="https://img.shields.io/github/followers/himanshu70784231?label=FOLLOWERS&style=flat-square&color=1C2541" alt="Followers"/>
+<img src="https://img.shields.io/github/stars/himanshu70784231?label=TOTAL%20STARS&style=flat-square&color=1C2541" alt="GitHub Stars"/>
+<img src="https://img.shields.io/badge/OPEN%20TO-COLLABORATION-198754?style=flat-square" alt="Open to Collaboration"/>
 
 </div>
 
 ---
+
 
 ## 🧭 Developer Overview
 
