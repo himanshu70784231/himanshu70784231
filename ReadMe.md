@@ -70,39 +70,39 @@
 
 </div>
 
-<table align="center" width="100%">
-<tr>
-<td>
 
-```yaml
-# DEVELOPER PROFILE
+<!-- =============== PREMIUM DEVELOPER HEADER =============== -->
 
-identity:
-  name: "Himanshu Chauhan"
-  role: "Software Developer"
-  interest: "AI & Software Engineering"
+<div align="center">
 
-currently_building:
-  project: "CODE3D-AI"
-  focus: "AI-powered Code Visualization"
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:050816,25:14213D,55:312E81,80:0891B2,100:06B6D4&text=Himanshu%20Chauhan&fontSize=48&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=SOFTWARE%20DEVELOPER%20%7C%20AI%20ENTHUSIAST&descSize=15&descAlignY=60&stroke=06B6D4&strokeWidth=1"/>
 
-currently_exploring:
-  - Java
-  - Backend Engineering
-  - Full-Stack Development
-  - AI / Machine Learning
-  - Cloud Technologies
+<br/>
 
-engineering_mindset:
-  - Think
-  - Build
-  - Test
-  - Improve
-```
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2500&pause=800&color=22D3EE&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Reality;Exploring+AI+%26+Software+Engineering;Developing+CODE3D-AI;Learning+%7C+Building+%7C+Innovating" alt="Typing SVG"/>
 
-</td>
-</tr>
-</table>
+<br/><br/>
+
+<a href="https://github.com/himanshu70784231">
+<img src="https://img.shields.io/badge/GitHub-Profile-0D1117?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://www.linkedin.com/in/himanshu-chauhan-16019a381/">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="https://code-3-d-ai.vercel.app/">
+<img src="https://img.shields.io/badge/CODE3D--AI-Explore-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/FOCUS-Software%20Development-06B6D4?style=flat-square"/>
+<img src="https://img.shields.io/badge/INTEREST-AI%20%26%20ML-8B5CF6?style=flat-square"/>
+<img src="https://img.shields.io/badge/MINDSET-Continuous%20Learning-10B981?style=flat-square"/>
+
+</div>
+
+<!-- =============== END HEADER =============== -->
+
 
 <div align="center">
 
