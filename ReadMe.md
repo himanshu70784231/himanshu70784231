@@ -21,6 +21,18 @@
 
 <br/><br/>
 
+<a href="https://github.com/himanshu70784231">
+  <img src="https://img.shields.io/badge/GitHub-Profile-0D1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/>
+</a>
+<a href="https://www.linkedin.com/in/himanshu-chauhan-16019a381/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="https://code-3-d-ai.vercel.app/">
+  <img src="https://img.shields.io/badge/CODE3D--AI-Live_Project-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="CODE3D-AI live project"/>
+</a>
+
+<br/><br/>
+
 <img src="https://komarev.com/ghpvc/?username=himanshu70784231&label=PROFILE%20VIEWS&color=1C2541&style=flat-square" alt="Profile views"/>
 <img src="https://img.shields.io/github/followers/himanshu70784231?label=FOLLOWERS&style=flat-square&color=1C2541" alt="Followers"/>
 <img src="https://img.shields.io/github/stars/himanshu70784231?label=TOTAL%20STARS&style=flat-square&color=1C2541" alt="Total stars"/>
@@ -46,80 +58,41 @@
 
 <a id="about"></a>
 
-
-<!-- ================= DEVELOPER IDENTITY PANEL ================= -->
+## 👋 About Me
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B132B,45:1C2541,100:3A506B&height=3&section=header" width="100%"/>
+### Turning Ideas Into Working Software
 
-<h2>
-  <img src="https://img.shields.io/badge/◈-DEVELOPER%20IDENTITY-00D9FF?style=for-the-badge&labelColor=0B132B"/>
-</h2>
-
-<h3>Turning Ideas Into Working Software</h3>
-
-<p>
-  <i>
-    I enjoy engineering practical solutions, exploring emerging technologies,
-    and transforming complex ideas into meaningful software.
-  </i>
-</p>
+*I enjoy engineering practical solutions, exploring emerging technologies and transforming complex ideas into meaningful software.*
 
 <br/>
 
-</div>
-
-
-<!-- =============== PREMIUM DEVELOPER HEADER =============== -->
-
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:050816,25:14213D,55:312E81,80:0891B2,100:06B6D4&text=Himanshu%20Chauhan&fontSize=48&fontColor=FFFFFF&fontAlignY=38&animation=fadeIn&desc=SOFTWARE%20DEVELOPER%20%7C%20AI%20ENTHUSIAST&descSize=15&descAlignY=60&stroke=06B6D4&strokeWidth=1"/>
-
-<br/>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2500&pause=800&color=22D3EE&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Reality;Exploring+AI+%26+Software+Engineering;Developing+CODE3D-AI;Learning+%7C+Building+%7C+Innovating" alt="Typing SVG"/>
-
-<br/><br/>
-
-<a href="https://github.com/himanshu70784231">
-<img src="https://img.shields.io/badge/GitHub-Profile-0D1117?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
-<a href="https://www.linkedin.com/in/himanshu-chauhan-16019a381/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://code-3-d-ai.vercel.app/">
-<img src="https://img.shields.io/badge/CODE3D--AI-Explore-7C3AED?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-<br/><br/>
-
-<img src="https://img.shields.io/badge/FOCUS-Software%20Development-06B6D4?style=flat-square"/>
-<img src="https://img.shields.io/badge/INTEREST-AI%20%26%20ML-8B5CF6?style=flat-square"/>
-<img src="https://img.shields.io/badge/MINDSET-Continuous%20Learning-10B981?style=flat-square"/>
-
-</div>
-
-<!-- =============== END HEADER =============== -->
-
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/01-ENGINEERING-00D9FF?style=flat-square&labelColor=0B132B"/>
-<img src="https://img.shields.io/badge/02-INNOVATION-A78BFA?style=flat-square&labelColor=0B132B"/>
-<img src="https://img.shields.io/badge/03-CONTINUOUS%20LEARNING-34D399?style=flat-square&labelColor=0B132B"/>
+<img src="https://img.shields.io/badge/01-ENGINEERING-00D9FF?style=flat-square&labelColor=0B132B" alt="Engineering"/>
+<img src="https://img.shields.io/badge/02-INNOVATION-A78BFA?style=flat-square&labelColor=0B132B" alt="Innovation"/>
+<img src="https://img.shields.io/badge/03-CONTINUOUS%20LEARNING-34D399?style=flat-square&labelColor=0B132B" alt="Continuous learning"/>
 
 <br/><br/>
 
 <sub>BUILDING WITH PURPOSE · LEARNING WITH CURIOSITY · IMPROVING EVERY DAY</sub>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3A506B,50:1C2541,100:0B132B&height=3&section=footer" width="100%"/>
-
 </div>
 
-<!-- ================= END DEVELOPER IDENTITY ================= -->
+<br/>
 
+```bash
+$ whoami
+  Himanshu Chauhan | Software Developer | AI Enthusiast
+
+$ current_project
+  CODE3D-AI - AI-powered code visualization platform
+
+$ exploring
+  Java | Backend Engineering | Full-Stack | AI/ML | Cloud
+
+$ mindset
+  Think. Build. Test. Improve.
+```
 
 | 🔭 Focus Area | Details |
 |---|---|
