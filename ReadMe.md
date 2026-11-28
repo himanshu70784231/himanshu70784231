@@ -46,29 +46,80 @@
 
 <a id="about"></a>
 
-## 👋 About Me
+
+<!-- ================= DEVELOPER IDENTITY PANEL ================= -->
 
 <div align="center">
 
-### Turning Ideas Into Working Software
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B132B,45:1C2541,100:3A506B&height=3&section=header" width="100%"/>
 
-*I enjoy building practical software, exploring emerging technologies and solving programming challenges through continuous learning.*
+<h2>
+  <img src="https://img.shields.io/badge/◈-DEVELOPER%20IDENTITY-00D9FF?style=for-the-badge&labelColor=0B132B"/>
+</h2>
+
+<h3>Turning Ideas Into Working Software</h3>
+
+<p>
+  <i>
+    I enjoy engineering practical solutions, exploring emerging technologies,
+    and transforming complex ideas into meaningful software.
+  </i>
+</p>
+
+<br/>
 
 </div>
 
-```bash
-$ whoami
-  Himanshu Chauhan | Software Developer | AI Enthusiast
+<table align="center" width="100%">
+<tr>
+<td>
 
-$ current_project
-  CODE3D-AI - AI-powered code visualization platform
+```yaml
+# DEVELOPER PROFILE
 
-$ exploring
-  Java | Backend Engineering | Full-Stack | AI/ML | Cloud
+identity:
+  name: "Himanshu Chauhan"
+  role: "Software Developer"
+  interest: "AI & Software Engineering"
 
-$ mindset
-  Think. Build. Test. Improve.
+currently_building:
+  project: "CODE3D-AI"
+  focus: "AI-powered Code Visualization"
+
+currently_exploring:
+  - Java
+  - Backend Engineering
+  - Full-Stack Development
+  - AI / Machine Learning
+  - Cloud Technologies
+
+engineering_mindset:
+  - Think
+  - Build
+  - Test
+  - Improve
 ```
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/01-ENGINEERING-00D9FF?style=flat-square&labelColor=0B132B"/>
+<img src="https://img.shields.io/badge/02-INNOVATION-A78BFA?style=flat-square&labelColor=0B132B"/>
+<img src="https://img.shields.io/badge/03-CONTINUOUS%20LEARNING-34D399?style=flat-square&labelColor=0B132B"/>
+
+<br/><br/>
+
+<sub>BUILDING WITH PURPOSE · LEARNING WITH CURIOSITY · IMPROVING EVERY DAY</sub>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:3A506B,50:1C2541,100:0B132B&height=3&section=footer" width="100%"/>
+
+</div>
+
+<!-- ================= END DEVELOPER IDENTITY ================= -->
+
 
 | 🔭 Focus Area | Details |
 |---|---|
