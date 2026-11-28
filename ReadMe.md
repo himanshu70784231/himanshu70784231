@@ -52,52 +52,57 @@
 
 </div>
 
----
 
-<!-- ===================== ABOUT ===================== -->
-
-<a id="about"></a>
-
-
-<!-- =============== ABOUT ME =============== -->
-
-<h2 align="center">
-  <img src="https://img.shields.io/badge/ABOUT%20ME-0B132B?style=for-the-badge&logo=github&logoColor=22D3EE"/>
-</h2>
+<!-- =============== ABOUT / DEVELOPER PROFILE =============== -->
 
 <div align="center">
 
-### Turning Ideas Into Working Software
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:06B6D4,50:6366F1,100:A855F7&height=3&section=header" width="100%"/>
 
-**Software Developer | AI Enthusiast | Problem Solver**
+<h2>01 &nbsp; / &nbsp; ABOUT THE DEVELOPER</h2>
 
-I enjoy building practical solutions, exploring emerging technologies,  
-and transforming ideas into meaningful software.
+<h1>Turning Ideas Into Working Software.</h1>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&duration=2800&pause=700&color=06B6D4&center=true&vCenter=true&width=550&lines=Software+Developer;AI+%26+Technology+Enthusiast;Building+%2A+Learning+%2A+Improving" alt="Developer tagline"/>
+
+<p>
+  I enjoy building practical software solutions, exploring emerging technologies,
+  and turning complex ideas into useful digital experiences.
+</p>
 
 <br/>
 
-<img src="https://img.shields.io/badge/ENGINEERING-06B6D4?style=flat-square"/>
-<img src="https://img.shields.io/badge/INNOVATION-8B5CF6?style=flat-square"/>
-<img src="https://img.shields.io/badge/CONTINUOUS%20LEARNING-10B981?style=flat-square"/>
+<table align="center">
+  <tr>
+    <td align="center" width="50%">
+      <b>⚡ CURRENTLY BUILDING</b><br/><br/>
+      <a href="https://code-3-d-ai.vercel.app/"><b>CODE3D-AI</b></a><br/>
+      <sub>AI-powered Code Visualization Platform</sub>
+    </td>
+    <td align="center" width="50%">
+      <b>⌘ CURRENTLY EXPLORING</b><br/><br/>
+      <b>Java · Backend · Full-Stack</b><br/>
+      <sub>AI / ML · Cloud Technologies</sub>
+    </td>
+  </tr>
+</table>
 
-<br/><br/>
+<br/>
+
+<b>MY APPROACH</b>
+
+<p>
+  <code>THINK</code> &nbsp;→&nbsp;
+  <code>BUILD</code> &nbsp;→&nbsp;
+  <code>TEST</code> &nbsp;→&nbsp;
+  <code>IMPROVE</code>
+</p>
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:06B6D4,50:6366F1,100:A855F7&height=3&section=footer" width="100%"/>
 
 </div>
 
-```bash
-┌──[ HIMANSHU@DEVELOPER ]
-│
-├── Role       : Software Developer & AI Enthusiast
-├── Building   : CODE3D-AI
-├── Exploring  : Java • Backend • Full-Stack • AI/ML • Cloud
-└── Philosophy : Think → Build → Test → Improve
-```
-
-<div align="center">
-  <sub>✦ BUILD WITH PURPOSE · INNOVATE WITH CURIOSITY · GROW EVERY DAY ✦</sub>
-</div>
-
-<!-- =============== END ABOUT ME =============== -->
+<!-- =============== END ABOUT SECTION =============== -->
 
 
 | 🔭 Focus Area | Details |
